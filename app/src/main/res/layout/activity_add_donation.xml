@@ -147,7 +147,7 @@
         android:id="@+id/tvDescLabel"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="DESCRIPTION"
+        android:text="CONTACT DETAILS"
         android:textSize="12sp"
         android:textStyle="bold"
         android:textColor="@android:color/black"
