@@ -40,6 +40,10 @@ class HomeActivity : AppCompatActivity() {
         binding.donatinbtn.setOnClickListener {
             startActivity(Intent(this, AddDonationActivity::class.java))
         }
+        binding.testimonybtn.setOnClickListener {
+            startActivity(Intent(this, TestimonyActivity::class.java))
+        }
+
     }
 
     private fun logoutUser() {
